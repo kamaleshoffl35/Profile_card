@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: antiquewhite;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 50px;
+}
+.profile-card{
+    background-color: aliceblue;
+    border: 2px solid burlywood;
+    border-radius: 10px;
+    padding: 15px;
+    max-width: 300px;
+    text-align: center;
+    margin: auto;
+    box-shadow: 0 4px 8px 
+}
+.role{
+    padding: 10px;
+}
+.bio{
+    padding: 10px;
+}
+button{
+    background-color: blue;
+    color: white;
+    padding: 5px;
+    border-radius: 8px;
+}
